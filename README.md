@@ -46,5 +46,5 @@ I enjoy developing projects that combine programming, problem-solving, and creat
 
 <p align="center">
   <img height="180" src="https://streak-stats.demolab.com?user=LuisFSForti&theme=tokyonight" />
-  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=LuisFSForti&layout=compact&theme=tokyonight" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=LuisFSForti&layout=compact&theme=tokyonight&size_weight=1" />
 </p>
