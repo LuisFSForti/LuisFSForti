@@ -28,6 +28,7 @@ I enjoy developing projects that combine programming, problem-solving, and creat
 ## Connect With Me
 
 [![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/lu%C3%ADs-forti-08bb7022a/)
+[![itch.io](https://img.shields.io/badge/itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)](https://piforti.itch.io/)
 
 ## 📊 GitHub Statistics
 
